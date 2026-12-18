@@ -1,0 +1,5 @@
+openai
+pydantic
+rapidfuzz
+python-dotenv
+tabulate
